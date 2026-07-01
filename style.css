@@ -1,0 +1,287 @@
+body {
+    background-color: black;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 80px;
+    color: white;
+    background-color: black;
+    font-size: x-large;
+
+
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 60px;
+
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+.login-btn {
+    background-color: orange;
+    color: white;
+    border: none;
+    padding: 10px 22px;
+    border-radius: 8px;
+    font-size: large;
+
+}
+
+.navbar button:hover {
+    background-color: #e65c00;
+    transform: scale(1.05);
+}
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: rgb(254, 240, 215);
+}
+
+
+.hero-text h1 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+
+.hero-text p {
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.primary {
+    background: orange;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+}
+
+.hero button:hover {
+    background-color: #e65c00;
+    transform: scale(1.05);
+}
+
+.secondary {
+    background: white;
+    border: 2px solid orange;
+    color: orange;
+    padding: 12px 25px;
+    border-radius: 8px;
+}
+
+
+
+.hero-image img {
+    width: 120%;
+
+
+}
+
+.Service {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.Service h2 {
+    margin-bottom: 40px;
+}
+
+.service-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+
+}
+
+.card {
+    width: 200px;
+    background: rgb(254, 240, 215);
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 0 6px black;
+
+}
+
+
+
+
+.card h3 {
+    margin-bottom: 10px;
+}
+
+.card p {
+    margin-bottom: 20px;
+}
+
+.card a {
+    text-decoration: none;
+    color: orange;
+    font-weight: bold;
+}
+
+.about {
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+
+}
+
+.about1 {
+    margin-top: 50px;
+    width: 700px;
+    background-color: white;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 0 6px black;
+    background-color: rgb(254, 240, 215);
+    font-size: large;
+}
+
+.about img {
+    margin-top: 20px;
+    width: 500px;
+    height: 300px;
+}
+
+.contact {
+    margin-top: 50px;
+    width: 400px;
+    background-color: white;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 0 6px black;
+}
+
+.contact {
+    text-align: center;
+    padding: 20px 10px;
+    background-color: rgb(254, 240, 215);
+    font-size: large;
+
+
+}
+
+.contact form {
+
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.contact input,
+.contact select {
+    padding: 8px;
+    border: 1px solid black;
+    border-radius: 8px;
+
+
+}
+
+.contact button {
+    padding: 10px;
+    background-color: orange;
+    border: none;
+    border-radius: 8px;
+    margin-top: 20px;
+
+
+}
+
+.contact button:hover {
+    background-color: #e65c00;
+    transform: scale(1.05);
+}
+
+footer {
+    background: rgb(254, 240, 215);
+    padding: 40px 100px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    font-size: large;
+}
+
+.footer-box {
+    width: 220px;
+}
+
+.footer-box p {
+    margin-top: 10px;
+}
+
+
+hr {
+    margin: 25px 0;
+}
+
+.copyright {
+    text-align: center;
+}
+
+@media(max-width:800px) {
+
+    .navbar {
+        flex-direction: column;
+        
+    }
+    .nav-links{
+        gap:15px;
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+    .hero{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .hero-text h1{
+        font-size:38px;
+    }
+
+    .hero-buttons{
+        justify-content:center;
+        flex-wrap:wrap;
+    }
+
+    .hero-image img{
+        width:100%;
+        margin-top:20px;
+    }
+
+    .service-container{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .card{
+        width:90%;
+    }
+
+    
+
+    .footer-container{
+        flex-direction:column;
+    }
+}
